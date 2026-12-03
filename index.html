@@ -51,7 +51,15 @@ input{width:100%;margin:8px 0;padding:10px;border-radius:9px;border:1px solid #3
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="apple-touch-icon" href="icons/icon-192.png">
 </head>
-<body><div id="app">
+<script>
+document.addEventListener('selectstart', function(e) {
+  e.preventDefault();
+});
+
+document.addEventListener('contextmenu', function(e) {
+  e.preventDefault();
+});
+</script><body><div id="app">
 <header><div><div class="logo">🎣 ULTIMATE FISHING</div><div class="sub">Твоя большая рыболовная история</div></div><div class="money">🪙 <span id="money">250</span></div></header>
 <div class="panel"><div class="row"><div><b id="level">Уровень 1</b><div class="small" id="xpText">0 / 100 XP</div></div><div class="small" id="weather">☀️ Ясно</div><div class="small" id="clock">🌅 Утро</div></div><div id="progress"><div id="xpFill"></div></div></div>
 <section id="fishingPage">
